@@ -13,4 +13,4 @@ Windows is only OS supported. macOS might be supported in future.
 ## Bypassing MDM
 1. Download the zip from my [releases](https://github.com/tling0001/MDM-Activation-Lock-Bypass-iPadOS-27).
 2. Unzip the file, open the folder labelled Click Me
-3. Run the MDM-Bypass.bat script
+3. Run the Activation-Bypass.bat script
