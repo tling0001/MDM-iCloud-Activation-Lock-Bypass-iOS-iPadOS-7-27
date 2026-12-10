@@ -11,6 +11,10 @@ Windows is only OS supported. macOS might be supported in future.
 3. [jrjr/libimobiledevice-windows](https://github.com/jrjr/libimobiledevice-windows)
 
 ## Bypassing MDM
-1. Download the zip from my [releases](https://github.com/tling0001/MDM-Activation-Lock-Bypass-iPadOS-27).
-2. Unzip the file, open the folder labelled Click Me
-3. Run the ClickHereToStart.bat script
+1. Make sure you have Python installed.
+2. Download the zip from my [releases](https://github.com/tling0001/MDM-Activation-Lock-Bypass-iPadOS-27).
+3. Unzip the file, open the folder labelled Click Me
+4. Run the ClickHereToStart.bat script
+
+## Support
+If you have any problems, create an issue.
