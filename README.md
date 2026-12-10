@@ -1,6 +1,6 @@
-# MDM Activation Lock Bypass iOS/iPadOS 27
+# MDM and iCloud Activation Lock Bypass iOS/iPadOS 7-27
 
-There is no source code because i just put together a bunch of different repos and stuff into 1. I tested on multiple iDevices running OS version 27 or greater, and they all worked. 
+There is no source code because i just put together a bunch of different repos and stuff into 1. I tested on multiple iDevices running OS versions 27+, and they all worked. Although I didn't test myself, this method was reported to be working on older OS versions too.
 
 Windows is only OS supported. macOS might be supported in future.
 
