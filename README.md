@@ -17,7 +17,7 @@ Windows is only OS supported. macOS might be supported in future.
 4. Run the ClickHereToStart.bat script
 
 ## Support
-If you have any problems, create an issue.
+If you have any problems, create an [issue](https://github.com/tling0001/MDM-iCloud-Activation-Lock-Bypass-iOS-iPadOS-7-27/issues).
 
 ##  Legal & Security Disclaimer
 
