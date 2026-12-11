@@ -18,3 +18,15 @@ Windows is only OS supported. macOS might be supported in future.
 
 ## Support
 If you have any problems, create an issue.
+
+##  Legal & Security Disclaimer
+
+This repo is intended only for devices that you own or are explicitly authorized to modify.
+
+Do not use stuff in this repo to bypass MDM restrictions on company-owned, school-owned, organizational or otherwise managed devices without permission from the responsible administrator.
+
+Unauthorized removal or bypass of Mobile Device Management controls may violate organizational policies, contracts or applicable law.
+
+This repo is provided for legitimate device administration, research and authorized security testing.
+
+**Use at your own risk.**
