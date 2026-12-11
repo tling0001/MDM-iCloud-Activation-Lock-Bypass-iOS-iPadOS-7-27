@@ -2,7 +2,8 @@
 
 There is no source code because i just put together a bunch of different repos and stuff into 1. I tested on multiple iDevices running OS versions 27+, and they all worked. Although I didn't test myself, this method was reported to be working on older OS versions too.
 
-Windows is only OS supported. macOS might be supported in future.
+Windows is only OS supported. macOS and Linux might be supported in the near future.
+Windows may require [iTunes for Windows from the Apple website](https://www.apple.com/itunes/download/win64).
 
 ## Sources used
 
